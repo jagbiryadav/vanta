@@ -1,0 +1,15 @@
+# Draft winget manifest. Fill InstallerSha256 after release artifacts are hosted.
+PackageIdentifier: Vanta.Vanta
+PackageVersion: 0.1.0-alpha
+PackageLocale: en-US
+Publisher: Vanta
+PackageName: Vanta
+ShortDescription: Voice-native AI terminal environment for Gemini CLI.
+License: MIT
+Installers:
+  - Architecture: x64
+    InstallerType: zip
+    InstallerUrl: https://github.com/jagbiryadav/vanta/releases/download/v0.1-alpha/vanta-v0.1-alpha-portable-win64.zip
+    InstallerSha256: TODO
+ManifestType: singleton
+ManifestVersion: 1.6.0

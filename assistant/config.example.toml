@@ -1,0 +1,74 @@
+[app]
+log_level = "INFO"
+activation_tone_hz = 880
+activation_tone_ms = 130
+
+[audio]
+sample_rate = 16000
+channels = 1
+frame_ms = 80
+input_device = ""
+output_device = ""
+
+[wakeword]
+enabled = true
+names = ["vanta", "hey vanta"]
+model_paths = []
+threshold = 0.42
+cooldown_seconds = 1.2
+sample_stride = 1
+inference_framework = "onnx"
+debug = false
+
+[vad]
+energy_threshold = 0.010
+min_speech_ms = 250
+silence_stop_ms = 3200
+max_record_seconds = 45.0
+pre_roll_ms = 400
+adaptive = true
+noise_floor_alpha = 0.08
+threshold_multiplier = 3.0
+debug = false
+
+[stt]
+model_size = "small"
+model_path = ""
+language = ""
+device = "auto"
+gpu_compute_type = "int8_float16"
+cpu_compute_type = "int8"
+beam_size = 1
+vad_filter = true
+preload = false
+
+[provider]
+active = "auto"
+gemini_command = "gemini"
+gemini_args = ["-m", "gemini-3-flash-preview", "-p", "{prompt}", "--output-format", "stream-json"]
+gemini_cwd = "assistant/runtime/gemini"
+gemini_native_args = ["-m", "gemini-3-flash-preview", "--skip-trust"]
+native_bridge = true
+persistent_native_session = true
+pty_cols = 120
+pty_rows = 40
+speech_mode = "response-only"
+speech_status_cooldown_seconds = 4.0
+speech_audio_cooldown_seconds = 0.6
+gemini_api_model = "gemini-3-flash-preview"
+gemini_api_key_env = "GEMINI_API_KEY"
+gemini_api_base_url = "https://generativelanguage.googleapis.com/v1beta"
+timeout_seconds = 120.0
+
+[tts]
+engine = "piper"
+piper_command = "piper"
+piper_model = ""
+piper_config = ""
+voice_speed = 1.0
+sentence_streaming = true
+min_chunk_chars = 32
+max_chunk_chars = 140
+enabled = true
+warmup_text = "Vanta ready."
+warmup = false
