@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Vanta voice-native AI terminal">
+  <rect width="1200" height="630" fill="#070809"/>
+  <rect x="96" y="88" width="1008" height="454" rx="18" fill="#111315" stroke="#292d31"/>
+  <text x="144" y="185" fill="#eef0ed" font-family="Arial, sans-serif" font-size="72" font-weight="600">Vanta</text>
+  <text x="144" y="255" fill="#c9cece" font-family="Arial, sans-serif" font-size="38">Voice-native AI terminal environment</text>
+  <text x="144" y="363" fill="#9aa79b" font-family="Consolas, monospace" font-size="32">[listening]</text>
+  <text x="144" y="421" fill="#eef0ed" font-family="Consolas, monospace" font-size="30">&gt; vanta --push-to-talk</text>
+</svg>
